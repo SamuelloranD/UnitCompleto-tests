@@ -95,6 +95,7 @@ Buscar todos os itens quando a lista está vazia - Garante que a API retorne uma
 Buscar todos os itens quando existem dados - Valida o "caminho feliz" para a listagem, verificando a estrutura do array JSON e o número de itens.
 Verificar a estrutura completa da resposta de erro - Além de checar o status `400 Bad Request`, vamos garantir que o corpo do erro contenha as mensagens de validação corretas para os campos específicos.
 
+------------------------MARCO VA01--------------------------------
 
 <img width="1021" height="254" alt="image" src="https://github.com/user-attachments/assets/bf7b1f6e-3fca-4542-9121-b0d7d81efc61" />
 Implementei dois novos endpoints e cobri regras de negocio com testes unitários.
