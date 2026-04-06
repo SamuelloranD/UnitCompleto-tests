@@ -96,3 +96,9 @@ Buscar todos os itens quando existem dados - Valida o "caminho feliz" para a lis
 Verificar a estrutura completa da resposta de erro - Além de checar o status `400 Bad Request`, vamos garantir que o corpo do erro contenha as mensagens de validação corretas para os campos específicos.
 
 
+<img width="1021" height="254" alt="image" src="https://github.com/user-attachments/assets/bf7b1f6e-3fca-4542-9121-b0d7d81efc61" />
+Implementei dois novos endpoints e cobri regras de negocio com testes unitários.
+1) POST /api/items/{id}/clone clona um item existente com um novo nome: valida nome não vazio (lança InvalidItemDataException) e valida item existente (lança ItemNotFoundException).
+2) PATCH /api/items/{id}/description atualiza apenas a descrição: valida descrição não vazia (lanca InvalidItemDataException) e valida item existente (lança ItemNotFoundException).
+Criei as exceções customizadas e tratei no RestExceptionHandler para retornar 400/404.
+
